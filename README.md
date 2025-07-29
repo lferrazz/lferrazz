@@ -23,8 +23,7 @@
   
      ‎  💻 Analise e Desenvolvimento de Sistemas
        🎮 Entusiasta de um CSin e um tenis de mesa
-       💜 I like some japanese cartoons
- 
+   
 
 
 <!--linha-->
