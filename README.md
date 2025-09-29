@@ -1,23 +1,9 @@
-<!-- Hello World -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&random=false&width=524&lines=+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+" alt="Typing SVG">
-  </a>
-</div>
-
-<!--linha-->
-  <div align="center">
+<h1> Oi meu nome é Luiz Felipe. </h1>
+<h2>Seja bem vindo(a) ao meu perfil</h2>
 
   ##
- 
-  </div>
-
-<!-- Sobre mim -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&random=false&width=524&lines=About+me" alt="Typing SVG">
-  </a>
-</div>
+<p>Estudante de Análise e Desenvolvimento de Sistemas no IFG, 24 anos, com foco na área de Dados. Em constante evolução, buscando desenvolver projetos que de análise, visualização e modelagem de dados para ajudar as decisões estratégicas.</p>
+  
 <img align="right" alt="" height="110px" src="./src/study.gif">
 <div align="center">
   
@@ -27,6 +13,19 @@
 
 
 <!--linha-->
+
+<div style="display: inline_block"><br>
+  <img align="center" alt="Luiz-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg">
+  <img align="center" alt="Luiz-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="Luiz-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Luiz-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Luiz-Spark" height="30" width="40 "src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-plain-wordmark.svg" />
+  <img align="center" alt="Luiz-sql" height="30" width="40 src="src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" / />
+               
+        
+          
+
+</div>
   <div align="center">
 
   ##
