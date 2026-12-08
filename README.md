@@ -2,7 +2,7 @@
 <h2>Seja bem vindo(a) ao meu perfil</h2>
 
   ##
-<p>Estudante de Análise e Desenvolvimento de Sistemas no IFG, 25 anos, com foco na área de Dados. Em constante evolução, buscando desenvolver projetos que de análise, visualização e modelagem de dados para ajudar as decisões estratégicas.</p>
+<p>Analista Desenvolvedor de Sistemas graduado pelo IFG, 26 anos, desenvolvedor com foco na área de Dados. Em constante evolução, buscando desenvolver projetos que de análise, visualização e modelagem de dados para ajudar as decisões estratégicas.</p>
   
 <img align="right" alt="" height="110px" src="./src/study.gif">
 <div align="center">
